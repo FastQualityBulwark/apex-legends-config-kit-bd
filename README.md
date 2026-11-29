@@ -1,4 +1,0 @@
-# apex-legends-config-kit-bd
-
-Apex Legends Config Kit — setup and tuning templates
-Official site and downloads are linked in the repository About section.
